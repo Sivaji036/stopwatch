@@ -1,0 +1,37 @@
+#start{
+    height: 30px;
+    width: 80px;
+    background-color:green;
+    color: aliceblue;
+    border-radius: 10px;
+}
+#stop{
+    height: 30px;
+    width: 80px;
+    background-color: red;
+    color: aliceblue;
+    border-radius: 10px;
+
+}
+#reset{
+    height: 30px;
+    width: 80px;
+    background-color: orange;
+    color: aliceblue;
+    border-radius: 10px;
+
+}
+
+#timer{
+    height: 200px;
+    width: 200px;
+    border:solid black 10px;
+    display: flex;
+    /* padding: 500px; */
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    font-size: larger;
+}
